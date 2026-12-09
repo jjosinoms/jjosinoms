@@ -1,8 +1,33 @@
-# 👋 Olá, eu sou o Jonas Josino!
+# 👋 Olá, eu sou o Jonas Josino
 
-Sou **Desenvolvedor Full Stack**, graduado em **Sistemas de Informação** e técnico em **Informática**. Tenho experiência com desenvolvimento de sistemas web utilizando tecnologias modernas e foco em performance, usabilidade e escalabilidade.
+Sou **Desenvolvedor Full Stack Pleno**, graduado em **Sistemas de Informação** (Estácio de Sá) e técnico em **Informática** (Senac). Tenho experiência com desenvolvimento de sistemas web utilizando tecnologias modernas e foco em performance, usabilidade e escalabilidade.
 
-Atualmente, busco novas oportunidades como **Desenvolvedor Web** ou **Analista de Sistemas**.
+> Este perfil foi montado junto com IA, e eu faço questão de dizer isso abertamente: uso IA como ferramenta de trabalho no meu dia a dia, como todo mundo hoje. Ela me ajuda a escrever, revisar e organizar as coisas — mas as decisões, o código e os projetos são meus.
+
+No momento, estou **sem vínculo empregatício e buscando uma nova oportunidade** como Desenvolvedor Web ou Analista de Sistemas, de preferência **remota**. Se você está contratando — ou conhece alguém que esteja — fala comigo.
+
+---
+
+## 🚀 Projetos em destaque
+
+### HealthArea — sistema para gestão de psicólogos (projeto pessoal, descontinuado)
+Plataforma completa para psicólogos gerenciarem pacientes, sessões, prontuários e pagamentos, com videochamada, blog e painel administrativo.
+
+- **[HealthArea-front](https://github.com/jjosinoms/HealthArea-front)** — front-end em Angular
+- **[HealthArea-back](https://github.com/jjosinoms/HealthArea-back)** — back-end em Node.js, Express, TypeScript e MongoDB
+- Projeto descontinuado e atualmente offline: os repositórios acima são cópias públicas de portfólio, publicadas a partir de um snapshot limpo do código original.
+
+### NovaDrive — gerenciador de arquivos estilo Drive
+Gerenciador de arquivos com assistente Gemini, economia doméstica e editor de código.
+
+- **[NovaDrive](https://github.com/jjosinoms/NovaDrive)**
+
+### concursoUniRio — plataforma de estudos para concurso (UNIRIO)
+Plataforma de estudos para concurso em Angular 21.
+
+- **[concursoUniRio](https://github.com/jjosinoms/concursoUniRio)** — [Acesse online](https://concurso-uni-rio.vercel.app)
+
+Também tenho outros projetos menores por aqui, como jogos em JavaScript e experimentos em Angular — vale dar uma olhada nos meus repositórios.
 
 ---
 
@@ -15,14 +40,6 @@ Atualmente, busco novas oportunidades como **Desenvolvedor Web** ou **Analista d
 
 ---
 
-## 🚀 Projetos em destaque
-
-- **[concursoUniRio](https://github.com/jjosinoms/concursoUniRio)** — Plataforma de estudos para concurso (UNIRIO), em Angular 21. [Acesse online](https://concurso-uni-rio.vercel.app)
-- **[FridgeFit](https://github.com/jjosinoms/FridgeFit)** — Jogo de puzzle em JavaScript: organize os itens na geladeira. [Jogue online](https://fridge-fit-two.vercel.app)
-- **[projetoVTAngular](https://github.com/jjosinoms/projetoVTAngular)** — Frontend em Angular para gestão de visitas técnicas.
-
----
-
 ## 📬 Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/jonasjosino)
@@ -31,4 +48,4 @@ Atualmente, busco novas oportunidades como **Desenvolvedor Web** ou **Analista d
 
 ---
 
-📂 Confira meus repositórios abaixo para conhecer meus projetos e habilidades práticas.
+👋 Confira meus repositórios abaixo para conhecer meus projetos e habilidades práticas.
